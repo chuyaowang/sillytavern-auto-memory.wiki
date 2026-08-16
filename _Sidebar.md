@@ -1,7 +1,5 @@
 ## Pages
 
-***
-
 *   [Home](Home)
 *   [Prerequisites](Prerequisites)
 *   [Installing the Memory System](Installing-the-Memory-System)
